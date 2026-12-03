@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coastline Grand Prix</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="shell">
+    <canvas id="game" width="1280" height="720" aria-label="Coastline Grand Prix racing game"></canvas>
+    <section id="panel" aria-label="Race controls">
+      <h1>Coastline Grand Prix</h1>
+      <p>Three laps. Brake early for the hairpin, drift the cliff bend, and beat five rivals to the chequered line.</p>
+      <div class="buttons">
+        <button id="startBtn" type="button">Start race</button>
+        <button id="pauseBtn" type="button">Pause</button>
+        <button id="restartBtn" type="button">Restart</button>
+      </div>
+      <p class="keys">Drive: WASD or arrows · Handbrake: Space · Pause: P · Restart: R</p>
+    </section>
+  </main>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
